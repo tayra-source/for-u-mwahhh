@@ -1,0 +1,230 @@
+/* ---------- GENERAL ---------- */
+
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(
+        180deg,
+        #ffe6f2,
+        #ffd7eb,
+        #fff3fb
+    );
+}
+
+/* ---------- CARD ---------- */
+
+.card{
+
+    width:430px;
+    max-width:90%;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+    position:relative;
+
+    z-index:5;
+
+    animation:pop .5s;
+}
+
+@keyframes pop{
+
+    from{
+        transform:scale(.92);
+        opacity:0;
+    }
+
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+
+}
+
+/* ---------- TITLES ---------- */
+
+h1{
+
+    color:#ff5f9e;
+
+    margin-bottom:10px;
+
+}
+
+h2{
+
+    color:#ff5f9e;
+
+}
+
+.subtitle{
+
+    color:#666;
+
+    font-size:19px;
+
+    margin-bottom:5px;
+
+}
+
+.smallText{
+
+    color:#999;
+
+    font-size:14px;
+
+    margin-bottom:25px;
+
+}
+
+/* ---------- BUTTONS ---------- */
+
+button{
+
+    background:#ff78ad;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 28px;
+
+    margin:10px;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    transition:.25s;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+button:hover{
+
+    transform:scale(1.08);
+
+    background:#ff5f9e;
+
+}
+
+/* ---------- PROGRESS BAR ---------- */
+
+#progress{
+
+    width:100%;
+
+    height:10px;
+
+    background:#ffe5f0;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin-bottom:30px;
+
+}
+
+#progressBar{
+
+    width:0%;
+
+    height:100%;
+
+    background:#ff6ea8;
+
+    transition:.4s;
+
+}
+
+/* ---------- FLOATING HEARTS ---------- */
+
+.heart{
+
+    position:fixed;
+
+    bottom:-30px;
+
+    font-size:24px;
+
+    animation:floatUp linear forwards;
+
+}
+
+@keyframes floatUp{
+
+    from{
+
+        transform:translateY(0);
+
+        opacity:0;
+
+    }
+
+    20%{
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateY(-120vh);
+
+        opacity:0;
+
+    }
+
+}
+
+/* ---------- STARS ---------- */
+
+.stars{
+
+    position:absolute;
+
+    top:40px;
+
+    color:white;
+
+    font-size:24px;
+
+    opacity:.6;
+
+    animation:twinkle 3s infinite alternate;
+
+}
+
+@keyframes twinkle{
+
+    from{
+
+        opacity:.25;
+
+    }
+
+    to{
+
+        opacity:.9;
+
+    }
+
+}
